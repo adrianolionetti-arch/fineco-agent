@@ -65,3 +65,11 @@ jobs:
             git pull --rebase --autostash origin main || true
           done
           echo "::warning::Push fallito dopo 3 tentativi"
+
+      - name: Controlla invio email
+        if: always()
+        run: |
+          if [ -s /tmp/email_fallita.txt ]; then
+            echo "::error::La mail non è partita: $(head -1 /tmp/email_fallita.txt)"
+            exit 1
+          fi

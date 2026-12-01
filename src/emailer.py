@@ -241,6 +241,7 @@ def send_email(briefing: dict, portfolio_data: dict) -> bool:
 
     if not gmail_user or not gmail_pass:
         print("[ERRORE] GMAIL_USER o GMAIL_APP_PASSWORD non configurati")
+        segnala_email_fallita("credenziali Gmail mancanti")
         return False
 
     today = datetime.now().strftime("%A %d %B %Y")
@@ -397,4 +398,18 @@ Attenzione: {briefing.get('signal_counter')}
         return True
     except Exception as e:
         print(f"[ERRORE SMTP] {e}")
+        segnala_email_fallita(f"SMTP: {e}")
         return False
+
+
+def segnala_email_fallita(motivo: str) -> None:
+    """Lascia traccia di un invio fallito per lo step finale del workflow.
+
+    Il dettaglio stampato nel log non basta: dal 19 al 30 novembre 2026 le
+    mail non sono partite e i run risultavano tutti verdi, perché briefing e
+    verdetto andavano avanti comunque. Lo step "Controlla invio email" legge
+    questo file e fa fallire il run, così arriva la notifica di GitHub, che
+    non dipende dall'SMTP.
+    """
+    with open("/tmp/email_fallita.txt", "a", encoding="utf-8") as f:
+        f.write(motivo + "\n")

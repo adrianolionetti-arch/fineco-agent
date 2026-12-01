@@ -143,6 +143,12 @@ def build_progress_widget(progress: dict) -> str:
     """
 
 
+def segnala_email_fallita(motivo: str) -> None:
+    """Vedi emailer.segnala_email_fallita: stessa traccia, stesso file."""
+    with open("/tmp/email_fallita.txt", "a", encoding="utf-8") as f:
+        f.write(motivo + "\n")
+
+
 def send_email(subject: str, html: str, plain: str) -> bool:
     """Invio SMTP Gmail riusando i secrets del briefing quotidiano."""
     if os.environ.get("SKIP_EMAIL"):
@@ -154,6 +160,7 @@ def send_email(subject: str, html: str, plain: str) -> bool:
     recipient = os.environ.get("RECIPIENT_EMAIL", gmail_user)
     if not gmail_user or not gmail_pass:
         print("[ERRORE] GMAIL_USER / GMAIL_APP_PASSWORD mancanti")
+        segnala_email_fallita("credenziali Gmail mancanti")
         return False
 
     msg = MIMEMultipart("alternative")
@@ -171,6 +178,7 @@ def send_email(subject: str, html: str, plain: str) -> bool:
         return True
     except Exception as e:
         print(f"[ERRORE SMTP] {e}")
+        segnala_email_fallita(f"SMTP: {e}")
         return False
 
 
