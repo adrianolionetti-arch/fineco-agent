@@ -7,9 +7,39 @@
     "days": 25,
     "operations": 1,
     "hold_days": 18,
-    "sealed": true
+    "sealed": false
   },
   "closed_months": [
+    {
+      "month": "2026-11",
+      "start": "2026-11-02",
+      "end": "2026-11-30",
+      "giorni": 25,
+      "n_operazioni": 1,
+      "n_hold": 18,
+      "n_rifiutate": 6,
+      "motivi_rifiuto": {
+        "prezzo non disponibile": 6
+      },
+      "quota_hold": 72.0,
+      "commissioni_eur": 2.95,
+      "twr_paper": -2.4207867030068164,
+      "twr_reale": 2.963335007533896,
+      "twr_benchmark": 4.356509730440172,
+      "alfa_vs_reale": -5.384121710540713,
+      "alfa_vs_benchmark": -6.777296433446988,
+      "integra": true,
+      "operazioni": [
+        {
+          "date": "2026-11-03",
+          "action": "BUY",
+          "ticker": "SGLD.MI",
+          "amount_eur": 330,
+          "conviction": 3,
+          "rationale": "Il portafoglio è al 72% azionario con forte concentrazione USA/tech: l'oro è l'unico vero decorrelante disponibile e lo prendo dopo un ritracciamento del -8% sul mese. Investo 330€ (una quota intera) lasciando comunque ~185€ di liquidità prima dei dati macro."
+        }
+      ]
+    },
     {
       "month": "2026-10",
       "start": "2026-10-01",
