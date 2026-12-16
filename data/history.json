@@ -4335,13 +4335,13 @@
   },
   {
     "date": "2026-12-16",
-    "daily_change_pct": -1.5,
+    "daily_change_pct": -1.38,
     "holdings_snapshot": [
       {
         "ticker": "1NVDA.MI",
-        "daily_pct": -3.56,
-        "weekly_pct": -8.19,
-        "monthly_pct": -42.32
+        "daily_pct": 0.46,
+        "weekly_pct": -9.83,
+        "monthly_pct": -40.15
       },
       {
         "ticker": "VWCE.MI",
@@ -4362,6 +4362,6 @@
         "monthly_pct": 1.39
       }
     ],
-    "cumulative_index": 97.43
+    "cumulative_index": 97.55
   }
 ]

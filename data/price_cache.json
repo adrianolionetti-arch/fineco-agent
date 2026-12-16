@@ -1,11 +1,11 @@
 {
   "1NVDA.MI": {
-    "current": 110.9,
+    "current": 112.19,
     "currency": "EUR",
-    "daily_change_pct": -3.56,
-    "weekly_change_pct": -8.19,
-    "monthly_change_pct": -42.32,
-    "cached_at": "2026-12-16T02:13:55.940514"
+    "daily_change_pct": 0.46,
+    "weekly_change_pct": -9.83,
+    "monthly_change_pct": -40.15,
+    "cached_at": "2026-12-16T17:05:13.412545"
   },
   "VWCE.MI": {
     "current": 161.92,
@@ -32,36 +32,36 @@
     "cached_at": "2026-12-16T02:13:56.576654"
   },
   "IEF": {
-    "current": 85.74,
+    "current": 86.02,
     "currency": "EUR",
-    "daily_change_pct": 0.15,
-    "weekly_change_pct": 1.43,
-    "monthly_change_pct": 1.11,
-    "cached_at": "2026-12-16T02:13:56.890869"
+    "daily_change_pct": -0.36,
+    "weekly_change_pct": 0.63,
+    "monthly_change_pct": 0.19,
+    "cached_at": "2026-12-16T17:06:01.500789"
   },
   "GOVT": {
-    "current": 20.77,
+    "current": 20.87,
     "currency": "EUR",
-    "daily_change_pct": 0.04,
-    "weekly_change_pct": 1.0,
-    "monthly_change_pct": 0.59,
-    "cached_at": "2026-12-16T02:13:57.173066"
+    "daily_change_pct": -0.25,
+    "weekly_change_pct": 0.38,
+    "monthly_change_pct": 0.02,
+    "cached_at": "2026-12-16T17:06:03.570010"
   },
   "AGG": {
-    "current": 89.74,
+    "current": 90.11,
     "currency": "EUR",
-    "daily_change_pct": 0.05,
-    "weekly_change_pct": 0.95,
-    "monthly_change_pct": 0.55,
-    "cached_at": "2026-12-16T02:13:57.560337"
+    "daily_change_pct": -0.29,
+    "weekly_change_pct": 0.29,
+    "monthly_change_pct": -0.2,
+    "cached_at": "2026-12-16T17:06:05.604948"
   },
   "GLD": {
-    "current": 315.46,
+    "current": 311.09,
     "currency": "EUR",
-    "daily_change_pct": 1.12,
-    "weekly_change_pct": -1.59,
-    "monthly_change_pct": -5.6,
-    "cached_at": "2026-12-16T02:13:57.769657"
+    "daily_change_pct": -2.07,
+    "weekly_change_pct": -5.84,
+    "monthly_change_pct": -10.84,
+    "cached_at": "2026-12-16T17:06:07.649576"
   },
   "EEM": {
     "current": 50.97,
@@ -88,36 +88,36 @@
     "cached_at": "2026-12-16T02:13:58.468857"
   },
   "MSFT": {
-    "current": 392.8,
+    "current": 397.86,
     "currency": "EUR",
-    "daily_change_pct": -1.38,
-    "weekly_change_pct": -11.45,
-    "monthly_change_pct": -18.95,
-    "cached_at": "2026-12-16T02:14:01.380793"
+    "daily_change_pct": 0.58,
+    "weekly_change_pct": -7.24,
+    "monthly_change_pct": -23.58,
+    "cached_at": "2026-12-16T17:07:03.957221"
   },
   "GOOGL": {
-    "current": 244.24,
+    "current": 246.81,
     "currency": "EUR",
-    "daily_change_pct": -1.51,
-    "weekly_change_pct": -7.72,
-    "monthly_change_pct": -6.24,
-    "cached_at": "2026-12-16T02:14:02.108041"
+    "daily_change_pct": 0.35,
+    "weekly_change_pct": -6.75,
+    "monthly_change_pct": -8.81,
+    "cached_at": "2026-12-16T17:07:06.005201"
   },
   "META": {
-    "current": 611.81,
+    "current": 626.12,
     "currency": "EUR",
-    "daily_change_pct": -0.22,
-    "weekly_change_pct": -0.44,
-    "monthly_change_pct": 5.91,
-    "cached_at": "2026-12-16T02:14:03.120224"
+    "daily_change_pct": 1.62,
+    "weekly_change_pct": 2.65,
+    "monthly_change_pct": 6.09,
+    "cached_at": "2026-12-16T17:07:08.076672"
   },
   "JPM": {
-    "current": 270.14,
+    "current": 271.69,
     "currency": "EUR",
-    "daily_change_pct": -1.25,
-    "weekly_change_pct": -6.78,
-    "monthly_change_pct": -14.07,
-    "cached_at": "2026-12-16T02:14:03.725459"
+    "daily_change_pct": -0.13,
+    "weekly_change_pct": -7.24,
+    "monthly_change_pct": -17.63,
+    "cached_at": "2026-12-16T17:07:10.121129"
   },
   "AAPL": {
     "current": 304.81,
