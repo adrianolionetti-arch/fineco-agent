@@ -4487,5 +4487,36 @@
       }
     ],
     "cumulative_index": 98.32
+  },
+  {
+    "date": "2026-12-24",
+    "daily_change_pct": 0.87,
+    "holdings_snapshot": [
+      {
+        "ticker": "1NVDA.MI",
+        "daily_pct": 4.36,
+        "weekly_pct": 14.22,
+        "monthly_pct": -18.95
+      },
+      {
+        "ticker": "VWCE.MI",
+        "daily_pct": 0.67,
+        "weekly_pct": 5.37,
+        "monthly_pct": 7.33
+      },
+      {
+        "ticker": "EQAC.MI",
+        "daily_pct": 1.25,
+        "weekly_pct": 7.05,
+        "monthly_pct": 13.41
+      },
+      {
+        "ticker": "AGGH.MI",
+        "daily_pct": -0.04,
+        "weekly_pct": -0.68,
+        "monthly_pct": -0.25
+      }
+    ],
+    "cumulative_index": 99.18
   }
 ]
