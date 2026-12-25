@@ -1,12 +1,12 @@
 {
   "active": true,
   "started": "2026-10-01",
-  "updated_at": "2026-12-24T13:43:56.172601+00:00",
+  "updated_at": "2026-12-25T13:38:05.715140+00:00",
   "current_month": {
     "month": "2026-12",
-    "days": 10,
+    "days": 11,
     "operations": 2,
-    "hold_days": 8,
+    "hold_days": 9,
     "sealed": true
   },
   "closed_months": [
