@@ -11,6 +11,42 @@
   },
   "closed_months": [
     {
+      "month": "2026-12",
+      "start": "2026-12-03",
+      "end": "2026-12-31",
+      "giorni": 14,
+      "n_operazioni": 2,
+      "n_hold": 12,
+      "n_rifiutate": 0,
+      "motivi_rifiuto": {},
+      "quota_hold": 85.7,
+      "commissioni_eur": 5.9,
+      "twr_paper": 1.1583675437289775,
+      "twr_reale": -1.414772172894907,
+      "twr_benchmark": -0.9436948815059409,
+      "alfa_vs_reale": 2.5731397166238845,
+      "alfa_vs_benchmark": 2.1020624252349185,
+      "integra": true,
+      "operazioni": [
+        {
+          "date": "2026-12-03",
+          "action": "BUY",
+          "ticker": "XDWH.MI",
+          "amount_eur": 300,
+          "conviction": 3,
+          "rationale": "Il portafoglio e' sbilanciato su USA/tech e manca di settori difensivi: la salute e' l'unico mattone diversificante che posso aggiungere senza alzare il rischio gia' alto. Uso solo parte della liquidita' (restano ~€380) lasciando margine prima di NFP e CPI."
+        },
+        {
+          "date": "2026-12-04",
+          "action": "BUY",
+          "ticker": "EIMI.MI",
+          "amount_eur": 300,
+          "conviction": 3,
+          "rationale": "La liquidita' ferma va impiegata dove riduce il rischio: gli emergenti sono l'unico blocco non correlato al tech USA che domina il portafoglio, e li compro dopo un mese -4% invece che sui massimi del Nasdaq. Resta un piccolo cuscinetto di cassa in vista del CPI del 10/12."
+        }
+      ]
+    },
+    {
       "month": "2026-11",
       "start": "2026-11-02",
       "end": "2026-11-30",
